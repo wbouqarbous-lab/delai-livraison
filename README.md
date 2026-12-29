@@ -25,17 +25,14 @@ LightGBM réduit l'erreur de 26 % sur le test par rapport à la médiane du traj
 - La date promise est affichée pour information, pas comme référence de performance.
 
 ## Lancer le projet
-Prérequis : Docker Desktop et Python 3.10 à 3.13.
+Prérequis : Docker Desktop.
 
 1. Télécharger [les données Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) et placer les CSV dans `data/`.
 2. Exécuter :
 
 ```bash
 docker compose up -d
-pip install -r requirements.txt
-python charger.py
-cd dbt
-dbt build --profiles-dir .
+docker compose -f docker-compose.yml -f compose.outils.yml run --rm outils
 ```
 
 Les identifiants du dépôt servent uniquement à la base locale de démonstration.
