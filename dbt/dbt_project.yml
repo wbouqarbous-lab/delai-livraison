@@ -1,0 +1,11 @@
+name: delai_livraison
+version: "1.0"
+profile: delai_livraison
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  delai_livraison:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,15 @@
+# Base PostgreSQL locale, accessible uniquement depuis cet ordinateur
+services:
+  postgres:
+    image: postgres:16
+    container_name: olist_postgres
+    environment:
+      POSTGRES_USER: olist
+      POSTGRES_PASSWORD: olist_local
+      POSTGRES_DB: olist
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - olist_data:/var/lib/postgresql/data
+volumes:
+  olist_data:

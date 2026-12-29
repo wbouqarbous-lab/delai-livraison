@@ -1,0 +1,12 @@
+.venv/
+data/*
+!data/.gitkeep
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+.user.yml
+__pycache__/
+mlflow.db
+mlruns/
+.ipynb_checkpoints/

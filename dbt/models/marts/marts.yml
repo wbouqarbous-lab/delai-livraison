@@ -1,0 +1,26 @@
+version: 2
+models:
+  - name: fct_livraisons
+    description: Une ligne par commande livree, avec delai reel, delai promis et retard.
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: seller_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_vendeurs')
+                field: seller_id
+      - name: delai_reel_j
+        data_tests: [not_null]
+  - name: mart_delais_par_mois
+    description: Suivi mensuel des delais et du taux de retard.
+    columns:
+      - name: mois_achat
+        data_tests: [unique, not_null]
+  - name: mart_delais_par_etat
+    description: Delais et taux de retard par Etat du client.
+    columns:
+      - name: etat_client
+        data_tests: [unique, not_null]

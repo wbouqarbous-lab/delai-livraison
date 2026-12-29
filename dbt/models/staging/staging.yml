@@ -1,0 +1,28 @@
+version: 2
+models:
+  - name: stg_commandes
+    columns:
+      - name: order_id
+        data_tests: [unique, not_null]
+      - name: achat
+        data_tests: [not_null]
+  - name: stg_articles
+    columns:
+      - name: order_id
+        data_tests: [not_null]
+  - name: stg_clients
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+  - name: stg_vendeurs
+    columns:
+      - name: seller_id
+        data_tests: [unique, not_null]
+  - name: stg_produits
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+  - name: stg_geo
+    columns:
+      - name: code_postal
+        data_tests: [unique, not_null]

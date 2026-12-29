@@ -1,0 +1,12 @@
+delai_livraison:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: "{{ env_var('PG_PORT', '5433') | int }}"
+      user: olist
+      password: olist_local
+      dbname: olist
+      schema: analytics
+      threads: 4
