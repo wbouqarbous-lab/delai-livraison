@@ -42,5 +42,4 @@ Les identifiants du dépôt servent uniquement à la base locale de démonstrati
 - `dbt/` : transformations SQL et tests de qualité
 - `notebooks/` : version 1 (retard) et version 2 (délai)
 
-## Prochaines étapes
-Tableau de bord Power BI, puis orchestration avec Airflow.
+
