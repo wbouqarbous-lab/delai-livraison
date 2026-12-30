@@ -3,7 +3,7 @@
 Projet de bout en bout : des fichiers bruts à une prédiction du nombre de jours avant livraison.
 
 ```
-CSV Olist -> PostgreSQL (raw) -> dbt (staging -> marts, testés) -> Power BI
+CSV Olist -> PostgreSQL (raw) -> dbt (staging -> marts, testés) 
         \-> notebook : DuckDB -> LightGBM -> MLflow
 ```
 
